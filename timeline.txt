@@ -1,3 +1,4 @@
 
 1971: First email is sent
 1972: C programming language emerges
+1973: Ethernet is invented
