@@ -11,3 +11,4 @@
 1980: IBM enters the personal computer market
 1981: MS-DOS is released
 1982: The term "Internet" is officially used
+1983: TCP/IP becomes the Internet standard
