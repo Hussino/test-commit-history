@@ -22,3 +22,4 @@
 1991: Linux kernel is released
 1992: The Internet goes public
 1993: Mosaic web browser popularizes the web
+1994: Netscape is founded
