@@ -9,3 +9,4 @@
 1978: Spam email is sent for the first time
 1979: Usenet is created
 1980: IBM enters the personal computer market
+1981: MS-DOS is released
