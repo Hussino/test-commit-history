@@ -20,3 +20,4 @@
 1989: World Wide Web is proposed
 1990: The first web browser is created
 1991: Linux kernel is released
+1992: The Internet goes public
