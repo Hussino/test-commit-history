@@ -4,3 +4,4 @@
 1973: Ethernet is invented
 1974: TCP/IP is proposed
 1975: Microsoft is founded
+1976: Apple is founded
