@@ -25,3 +25,4 @@
 1994: Netscape is founded
 1995: JavaScript and Java are released
 1996: Hotmail launches web-based email
+1997: Wi-Fi standard is introduced
