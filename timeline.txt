@@ -31,3 +31,4 @@
 2000: Dot-com bubble peaks
 2001: Wikipedia is launched
 2002: Friendster popularizes social networking
+2003: GitHub era begins with early DVCS ideas
