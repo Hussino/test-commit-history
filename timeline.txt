@@ -18,3 +18,4 @@
 1987: First major computer virus spreads
 1988: Morris Worm highlights Internet security risks
 1989: World Wide Web is proposed
+1990: The first web browser is created
