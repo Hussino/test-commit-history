@@ -34,3 +34,4 @@
 2003: GitHub era begins with early DVCS ideas
 2004: Facebook is founded
 2005: YouTube is launched
+2006: Twitter is created
