@@ -40,3 +40,4 @@
 2009: Bitcoin is introduced
 2010: Instagram launches
 2011: Siri popularizes voice assistants
+2012: Raspberry Pi makes computing accessible
