@@ -44,3 +44,4 @@
 2013: Docker is released
 2014: Kubernetes is announced
 2015: TensorFlow is open-sourced
+2016: AlphaGo defeats a world champion
