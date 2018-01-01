@@ -46,3 +46,4 @@
 2015: TensorFlow is open-sourced
 2016: AlphaGo defeats a world champion
 2017: AI and cloud-native adoption accelerates
+2018: GDPR reshapes data privacy
