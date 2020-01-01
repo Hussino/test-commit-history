@@ -48,3 +48,4 @@
 2017: AI and cloud-native adoption accelerates
 2018: GDPR reshapes data privacy
 2019: 5G networks begin deployment
+2020: Remote work reshapes software development
