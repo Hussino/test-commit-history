@@ -52,3 +52,4 @@
 2021: NFTs and Web3 gain mainstream attention
 2022: Generative AI enters public awareness
 2023: Large language models go mainstream
+2024: AI copilots become standard developer tools
