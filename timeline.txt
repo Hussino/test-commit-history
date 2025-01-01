@@ -53,3 +53,4 @@
 2022: Generative AI enters public awareness
 2023: Large language models go mainstream
 2024: AI copilots become standard developer tools
+2025: AI-assisted software development matures
