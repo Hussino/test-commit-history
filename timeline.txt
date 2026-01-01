@@ -54,3 +54,4 @@
 2023: Large language models go mainstream
 2024: AI copilots become standard developer tools
 2025: AI-assisted software development matures
+2026: The future is still being committed
